@@ -4,6 +4,9 @@ on:
     branches: [main]
     workflows: [test]
     types: [completed]
+permissions:
+  contents: read
+
 jobs:
   main:
     if: github.event.workflow_run.conclusion == 'success'
